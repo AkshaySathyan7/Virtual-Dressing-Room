@@ -17,13 +17,9 @@ A fun AI-powered project that lets you **try on clothes virtually** using your w
 - **Pillow**
 - **NumPy**
 
-## 📦 Installation
-```bash
-pip install opencv-python mediapipe rembg pillow numpy
-
-
 
 Project Folder Structure
+
 virtual_dressing_room/
 │
 ├── main.py
@@ -32,3 +28,11 @@ virtual_dressing_room/
 │   ├── jacket.png
 │   └── dress.png
 └── README.md
+
+
+## 📦 Installation
+```bash
+pip install opencv-python mediapipe rembg pillow numpy
+
+
+
